@@ -1,0 +1,19 @@
+---
+title: "scholar-link Extension Demo"
+format: html
+bibliography: references.bib
+filters:
+  - scholar-link
+---
+
+## Introduction
+
+This document demonstrates the [`scholar-link`](https://github.com/topepo/scholar-link) Quarto extension, which automatically adds Google Scholar hyperlinks to reference titles in the bibliography.
+
+## Citations
+
+The concept of tidy data [@wickham2014] has transformed how we think about data organization. For a comprehensive introduction to data science with R, see @wickham2023. The idea of literate programming [@knuth1984] continues to influence modern documentation practices.
+
+Two _other_ references are: @Manning2009 and @hand2001idiot.
+
+## References
