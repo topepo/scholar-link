@@ -40,3 +40,10 @@ In your quarto yml, add this filter:
 filters:
   - scholar-link
 ```
+
+## Notes
+
+The cases where no url is added are: 
+
+ - book citations, since these are not usually contained in Google Scholar (but reviews of these works are, often with the same title)
+ - Any BibTeX entry that allready contains `\href{}`.  
