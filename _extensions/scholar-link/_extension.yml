@@ -1,0 +1,6 @@
+title: Scholar Link
+author: Max Kuhn
+version: 0.0.1
+contributes:
+  filters:
+    - scholar-link.lua
